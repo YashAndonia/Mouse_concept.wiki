@@ -1,5 +1,4 @@
-Welcome to the Mouse_concept wiki!
-#Our Belief
+
 What do you think about when you hear the word 'mouse'?
 If the animal is the first thing in mind, you're in the wrong place : D
 
